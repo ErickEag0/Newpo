@@ -1,2 +1,3 @@
+https://github.blog/changelog/2025-04-22-updates-to-security-configuration-settings-for-customers-in-existing-grace-periods/
 # Newpo
 Abrir
